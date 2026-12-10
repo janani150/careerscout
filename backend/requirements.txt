@@ -1,0 +1,8 @@
+PyMuPDF
+python-docx
+pymongo
+dnspython
+Flask
+python-dotenv
+Flask-JWT-Extended
+sentence-transformers

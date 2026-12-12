@@ -6,3 +6,12 @@ Flask
 python-dotenv
 Flask-JWT-Extended
 sentence-transformers
+
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-JWT-Extended
+Flask-Cors
+python-dotenv
+Werkzeug
+pytest
